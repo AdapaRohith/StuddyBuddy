@@ -1288,6 +1288,10 @@
             padding: 1.2rem;
             transition: all 0.3s ease;
             cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+            overflow: hidden;
         }
 
         .resource-card:hover {
@@ -1301,6 +1305,7 @@
             align-items: center;
             gap: 1rem;
             margin-bottom: 0.8rem;
+            min-width: 0;
         }
 
         .resource-icon {
@@ -1315,16 +1320,23 @@
             font-size: 1.2rem;
         }
 
+        .resource-info {
+            flex: 1;
+            min-width: 0;
+        }
+
         .resource-info h5 {
             color: #ffffff;
             font-weight: 600;
             margin-bottom: 0.2rem;
             font-size: 0.95rem;
+            word-break: break-word;
         }
 
         .resource-meta {
             color: #94a3b8;
             font-size: 0.8rem;
+            word-break: break-word;
         }
 
         .resource-description {
@@ -1337,10 +1349,14 @@
         .resource-actions {
             display: flex;
             gap: 0.5rem;
+            justify-content: flex-end;
+            flex-wrap: wrap;
+            margin-top: auto;
+            width: 100%;
         }
 
         .resource-btn {
-            padding: 0.4rem 0.8rem;
+            padding: 0;
             border: 1px solid rgba(255, 255, 255, 0.2);
             border-radius: 8px;
             background: transparent;
@@ -1348,6 +1364,14 @@
             font-size: 0.8rem;
             cursor: pointer;
             transition: all 0.3s ease;
+            width: 38px;
+            height: 38px;
+            min-width: 38px;
+            flex: 0 0 38px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
         }
 
         .resource-btn:hover {
@@ -3022,10 +3046,10 @@
                     <div class="resource-description">${resource.description}</div>
                     <div class="resource-actions">
                         <button class="resource-btn" onclick="downloadResource('${resource.id}')">
-                            <i class="fa-solid fa-download"></i> Download
+                            <i class="fa-solid fa-download"></i>
                         </button>
                         <button class="resource-btn" onclick="viewResource('${resource.id}')">
-                            <i class="fa-solid fa-eye"></i> View
+                            <i class="fa-solid fa-eye"></i>
                         </button>
                     </div>
                 </div>
@@ -3544,7 +3568,6 @@ ${content}
                             gap: 0.5rem;
                         ">
                             <i class="fa-solid fa-download"></i>
-                            Download
                         </button>
                     </div>
                 </div>

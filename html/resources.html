@@ -212,6 +212,47 @@
                 width: 280px;
             }
         }
+
+        .resources-grid .resource-item {
+            flex-wrap: wrap;
+            align-items: flex-start;
+        }
+
+        .resources-grid .file-info {
+            flex: 1 1 220px;
+            min-width: 0;
+        }
+
+        .resources-grid .file-name,
+        .resources-grid .file-details {
+            overflow-wrap: anywhere;
+        }
+
+        .resources-grid .resource-actions,
+        .resources-grid .video-actions {
+            margin-left: auto;
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            flex: 0 0 auto;
+        }
+
+        .resources-grid .btn-download,
+        .resources-grid .btn-play {
+            flex: 0 0 auto;
+            min-width: 0;
+            white-space: nowrap;
+        }
+
+        @media (max-width: 768px) {
+            .resources-grid .resource-actions,
+            .resources-grid .video-actions {
+                width: 100%;
+                margin-left: 0;
+                justify-content: flex-start;
+            }
+        }
     </style>
 </head>
 <body>
@@ -366,10 +407,6 @@
                                     <span class="file-details">2.4 MB • Shared by John</span>
                                 </div>
                                 <div class="resource-actions">
-                                    <button class="btn-view" title="View Fluid_Dynamics.pdf">
-                                        <i class="fa-solid fa-eye"></i>
-                                        <span class="action-text">View</span>
-                                    </button>
                                     <button class="btn-download" title="Download Fluid_Dynamics.pdf">
                                         <i class="fa-solid fa-download"></i>
                                         <span class="download-text">Download</span>
@@ -383,10 +420,6 @@
                                     <span class="file-details">1.8 MB • Shared by Sarah</span>
                                 </div>
                                 <div class="resource-actions">
-                                    <button class="btn-view" title="View Circuit_Analysis.docx">
-                                        <i class="fa-solid fa-eye"></i>
-                                        <span class="action-text">View</span>
-                                    </button>
                                     <button class="btn-download" title="Download Circuit_Analysis.docx">
                                         <i class="fa-solid fa-download"></i>
                                         <span class="download-text">Download</span>
@@ -406,10 +439,6 @@
                                     <span class="file-details">15 KB • Shared by Mike</span>
                                 </div>
                                 <div class="resource-actions">
-                                    <button class="btn-view" title="View Heat_Transfer.py">
-                                        <i class="fa-solid fa-eye"></i>
-                                        <span class="action-text">View</span>
-                                    </button>
                                     <button class="btn-download" title="Download Heat_Transfer.py">
                                         <i class="fa-solid fa-download"></i>
                                         <span class="download-text">Download</span>
@@ -423,10 +452,6 @@
                                     <span class="file-details">8 KB • Shared by Alex</span>
                                 </div>
                                 <div class="resource-actions">
-                                    <button class="btn-view" title="View calculator.js">
-                                        <i class="fa-solid fa-eye"></i>
-                                        <span class="action-text">View</span>
-                                    </button>
                                     <button class="btn-download" title="Download calculator.js">
                                         <i class="fa-solid fa-download"></i>
                                         <span class="download-text">Download</span>
@@ -849,6 +874,7 @@
         });
     </script>
     
+    <script src="../js/resources-manager.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
