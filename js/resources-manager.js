@@ -7,12 +7,12 @@
         documents: {
             accept: '.pdf,.doc,.docx,.ppt,.pptx,.txt',
             iconClass: 'fa-solid fa-file-lines',
-            color: '#60a5fa'
+            color: '#a3a3a3'
         },
         code: {
             accept: '.py,.js,.html,.css,.java,.cpp,.c,.ipynb,.json,.ts',
             iconClass: 'fa-solid fa-code',
-            color: '#f59e0b'
+            color: '#d97706'
         },
         videos: {
             accept: '.mp4,.avi,.mkv,.mov,.wmv,.webm',
@@ -135,7 +135,7 @@
         li.dataset.resourceId = resource.id;
         li.innerHTML = `
             <div class="file-icon-wrapper">
-                <i class="${CATEGORY_CONFIG[resource.category]?.iconClass || 'fa-solid fa-file'}" style="color: ${CATEGORY_CONFIG[resource.category]?.color || '#60a5fa'};"></i>
+                <i class="${CATEGORY_CONFIG[resource.category]?.iconClass || 'fa-solid fa-file'}" style="color: ${CATEGORY_CONFIG[resource.category]?.color || '#a3a3a3'};"></i>
             </div>
             <div class="file-info">
                 <span class="file-name">${resource.title}</span>
@@ -159,7 +159,7 @@
         wrapper.dataset.resourceId = resource.id;
         wrapper.dataset.file = getResourceFileName(resource);
         wrapper.innerHTML = `
-            <i class="${CATEGORY_CONFIG[resource.category]?.iconClass || 'fa-solid fa-file'}" style="color: ${CATEGORY_CONFIG[resource.category]?.color || '#60a5fa'};"></i>
+            <i class="${CATEGORY_CONFIG[resource.category]?.iconClass || 'fa-solid fa-file'}" style="color: ${CATEGORY_CONFIG[resource.category]?.color || '#a3a3a3'};"></i>
             <div class="file-info">
                 <span class="file-name">${resource.title}</span>
                 <span class="file-details">${formatFileSize(resource.size)} • Uploaded from device</span>

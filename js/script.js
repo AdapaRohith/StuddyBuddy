@@ -201,7 +201,7 @@ function handleHeaderIconClick(icon) {
         showNotification('Added to favorites!', 'success');
         icon.classList.toggle('fa-regular');
         icon.classList.toggle('fa-solid');
-        icon.style.color = icon.classList.contains('fa-solid') ? '#ff6b6b' : '';
+        icon.style.color = icon.classList.contains('fa-solid') ? '#dc2626' : '';
     } else if (iconClass.includes('bars')) {
         toggleMobileNav();
     }
@@ -973,7 +973,7 @@ function showNotification(message, type = 'info') {
         color: white;
         padding: 12px 20px;
         margin-bottom: 10px;
-        border-radius: 8px;
+        border-radius: 4px;
         box-shadow: 0 4px 12px rgba(0,0,0,0.3);
         transform: translateX(400px);
         transition: transform 0.3s ease;
@@ -1019,10 +1019,10 @@ function hideNotification(notification) {
 
 function getNotificationColor(type) {
     const colors = {
-        success: 'linear-gradient(135deg, #27ae60, #2ecc71)',
-        error: 'linear-gradient(135deg, #e74c3c, #c0392b)',
-        warning: 'linear-gradient(135deg, #f39c12, #e67e22)',
-        info: 'linear-gradient(135deg, #667eea, #764ba2)'
+        success: 'linear-gradient(135deg, #065f46, #047857)',
+        error: 'linear-gradient(135deg, #dc2626, #b91c1c)',
+        warning: 'linear-gradient(135deg, #d97706, #c2410c)',
+        info: 'linear-gradient(135deg, #2d4739, #23382c)'
     };
     return colors[type] || colors.info;
 }
@@ -1444,16 +1444,16 @@ const notificationCSS = `
     }
     
     .modal-content {
-        background: linear-gradient(135deg, #0f0f23, #1a1a3e);
+        background: linear-gradient(135deg, #faf8f5, #ffffff);
         border: 1px solid rgba(255, 255, 255, 0.1);
-        border-radius: 15px;
+        border-radius: 6px;
         max-width: 500px;
         width: 90%;
         overflow: hidden;
     }
     
     .modal-header {
-        background: linear-gradient(135deg, #667eea, #764ba2);
+        background: linear-gradient(135deg, #2d4739, #23382c);
         padding: 20px;
         display: flex;
         justify-content: space-between;
@@ -1474,7 +1474,7 @@ const notificationCSS = `
         width: 100%;
         padding: 12px;
         border: 1px solid rgba(255, 255, 255, 0.2);
-        border-radius: 8px;
+        border-radius: 4px;
         background: rgba(255, 255, 255, 0.1);
         color: white;
     }

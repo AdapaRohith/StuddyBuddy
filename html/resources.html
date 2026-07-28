@@ -31,7 +31,7 @@
             left: 0;
             right: 0;
             bottom: 0;
-            background: linear-gradient(135deg, #0f0f23 0%, #1a1a3e 50%, #2d1b69 100%);
+            background: var(--surface);
             background-attachment: fixed;
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
@@ -44,7 +44,7 @@
         
         @supports not (backdrop-filter: blur(12px)) {
             .mobile-nav-overlay {
-                background: linear-gradient(135deg, rgba(15, 15, 35, 0.95) 0%, rgba(26, 26, 62, 0.95) 50%, rgba(45, 27, 105, 0.95) 100%);
+                background: linear-gradient(135deg, rgba(250, 248, 245, 0.95) 0%, rgba(255, 255, 255, 0.95) 50%, rgba(245, 239, 230, 0.95) 100%);
             }
         }
         
@@ -56,7 +56,7 @@
             left: 0;
             right: 0;
             bottom: 0;
-            background: linear-gradient(135deg, rgba(15, 15, 35, 0.3) 0%, rgba(26, 26, 62, 0.2) 50%, rgba(45, 27, 105, 0.3) 100%);
+            background: linear-gradient(135deg, rgba(250, 248, 245, 0.3) 0%, rgba(255, 255, 255, 0.2) 50%, rgba(245, 239, 230, 0.3) 100%);
             z-index: -1;
         }
         
@@ -71,8 +71,8 @@
             right: -320px;
             width: 300px;
             height: 100vh;
-            background: linear-gradient(180deg, #1a1a3e 0%, #2d1b69 100%);
-            box-shadow: -4px 0 20px rgba(0, 0, 0, 0.3);
+            background: linear-gradient(180deg, #ffffff 0%, #f5efe6 100%);
+            box-shadow: -4px 0 20px rgba(44, 44, 44, 0.10);
             transition: right 0.3s cubic-bezier(0.4, 0, 0.2, 1);
             overflow-y: auto;
             z-index: 10000;
@@ -88,19 +88,19 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #2d4739 0%, #23382c 100%);
         }
         
         .mobile-nav-title {
             font-size: 1.2rem;
             font-weight: 600;
-            color: #ffffff;
+            color: #2c2c2c;
         }
         
         .mobile-nav-close {
             background: none;
             border: none;
-            color: #ffffff;
+            color: #2c2c2c;
             font-size: 1.5rem;
             cursor: pointer;
             padding: 8px;
@@ -114,7 +114,7 @@
         }
         
         .mobile-nav-close:hover {
-            background: rgba(255, 255, 255, 0.1);
+            background: #ffffff;
         }
         
         .mobile-nav-list {
@@ -124,14 +124,14 @@
         }
         
         .mobile-nav-item {
-            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            border-bottom: 1px solid #c4baab;
         }
         
         .mobile-nav-link {
             display: flex;
             align-items: center;
             padding: 18px 20px;
-            color: rgba(255, 255, 255, 0.8);
+            color: #4a4a44;
             text-decoration: none;
             transition: all 0.2s ease;
             gap: 15px;
@@ -140,8 +140,8 @@
         
         .mobile-nav-link:hover,
         .mobile-nav-link.active {
-            background: rgba(255, 255, 255, 0.1);
-            color: #ffffff;
+            background: #ffffff;
+            color: #2c2c2c;
             transform: translateX(5px);
         }
         
@@ -149,7 +149,7 @@
             font-size: 1.2rem;
             width: 24px;
             text-align: center;
-            color: #667eea;
+            color: #2d4739;
         }
         
         .mobile-nav-link span {
@@ -168,11 +168,11 @@
                 display: block !important;
                 background: none;
                 border: none;
-                color: #ffffff;
+                color: #2c2c2c;
                 font-size: 1.5rem;
                 cursor: pointer;
                 padding: 12px;
-                border-radius: 8px;
+                border-radius: 4px;
                 transition: all 0.2s ease;
                 width: 48px;
                 height: 48px;
@@ -182,7 +182,7 @@
             }
             
             .nav-toggle:hover {
-                background: rgba(255, 255, 255, 0.1);
+                background: #ffffff;
                 transform: scale(1.1);
             }
             
@@ -254,6 +254,7 @@
             }
         }
     </style>
+
 </head>
 <body>
 
@@ -279,7 +280,7 @@
             
             <div class="user-section" id="userSection" style="display: none;">
                 <div class="user-profile">
-                    <img src="https://via.placeholder.com/40" alt="User Avatar">
+                    <img src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22%3E%3Crect%20width=%22100%22%20height=%22100%22%20fill=%22%23262626%22/%3E%3Ccircle%20cx=%2250%22%20cy=%2240%22%20r=%2217%22%20fill=%22%23737373%22/%3E%3Cpath%20d=%22M18%2092c0-18%2014-31%2032-31s32%2013%2032%2031%22%20fill=%22%23737373%22/%3E%3C/svg%3E" alt="User Avatar" width="40" height="40">
                     <div class="user-info">
                         <span class="user-name">John Doe</span>
                         <span class="user-email">john@email.com</span>
@@ -414,7 +415,7 @@
                                 </div>
                             </div>
                             <div class="resource-item" data-file="Circuit_Analysis.docx">
-                                <i class="fa-solid fa-file-word" style="color: #2b579a;"></i>
+                                <i class="fa-solid fa-file-word" style="color: #23382c;"></i>
                                 <div class="file-info">
                                     <span class="file-name">Circuit_Analysis.docx</span>
                                     <span class="file-details">1.8 MB • Shared by Sarah</span>
@@ -446,7 +447,7 @@
                                 </div>
                             </div>
                             <div class="resource-item" data-file="calculator.js">
-                                <i class="fa-brands fa-js-square" style="color: #f7df1e;"></i>
+                                <i class="fa-brands fa-js-square" style="color: #a16207;"></i>
                                 <div class="file-info">
                                     <span class="file-name">calculator.js</span>
                                     <span class="file-details">8 KB • Shared by Alex</span>
@@ -465,7 +466,7 @@
                         <h3><i class="fa-solid fa-video"></i> Video Lectures</h3>
                         <div class="resource-list">
                             <div class="resource-item" data-file="Thermodynamics_Lecture_1.mp4">
-                                <i class="fa-solid fa-play-circle" style="color: #ff6b6b;"></i>
+                                <i class="fa-solid fa-play-circle" style="color: #dc2626;"></i>
                                 <div class="file-info">
                                     <span class="file-name">Thermodynamics_Lecture_1.mp4</span>
                                     <span class="file-details">120 MB • 45 min • Shared by Prof. Smith</span>
@@ -875,7 +876,7 @@
     </script>
     
     <script src="../js/resources-manager.js"></script>
-    <script src="script.js"></script>
+    <script src="../js/script.js"></script>
 </body>
 </html>
 
