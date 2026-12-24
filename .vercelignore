@@ -1,0 +1,6 @@
+# server.js is only for running the site on your own computer.
+# On Vercel the site is plain static files.
+server.js
+package.json
+package-lock.json
+README.md
